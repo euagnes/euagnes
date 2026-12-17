@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 52" width="880" height="52" role="img" aria-label="02 / Integrações">
+<style>.b{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}</style>
+<rect x=".5" y=".5" width="879" height="51" rx="10" fill="#0d0e14" stroke="#262838"/>
+<rect x="0" y="10" width="4" height="32" rx="2" fill="#ff5fa2"/>
+<text x="22" y="31" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="12" font-weight="700" fill="#ff5fa2">02</text>
+<text x="52" y="31" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="14" fill="#4fd1c5">agnes@github<tspan fill="#8b8aa0">:~$ </tspan><tspan fill="#e8e6f0" font-weight="700">ls integracoes/</tspan></text>
+<rect class="b" x="320" y="18" width="9" height="17" fill="#ff5fa2"/>
+<text x="858" y="31" text-anchor="end" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="11" letter-spacing="2" fill="#8b8aa0">INTEGRAÇÕES</text>
+</svg>
