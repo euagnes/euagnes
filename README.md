@@ -18,8 +18,8 @@
 
 ## <img src="profile/title-integrations.svg" width="880" alt="02 / Integrações" />
 
-◆ **CRM E ATENDIMENTO**<br>
-<kbd>HubSpot</kbd> <kbd>CloudChat (Chatwoot)</kbd> <kbd>Auvo API v2</kbd>
+◆ **ATENDIMENTO E OPERAÇÃO**<br>
+<kbd>Auvo API v2</kbd> <kbd>CloudChat (Chatwoot)</kbd>
 
 ◆ **FINANCEIRO**<br>
 <kbd>QI Tech</kbd> <kbd>Superlógica</kbd> <kbd>Clicksign</kbd>
@@ -32,7 +32,8 @@
 <p align="center">
   <img src="https://img.shields.io/badge/n8n-14151f?style=for-the-badge&logo=n8n&logoColor=ff5fa2" alt="n8n" />
   <img src="https://img.shields.io/badge/Make-14151f?style=for-the-badge&logo=make&logoColor=ffb86b" alt="Make" />
-  <img src="https://img.shields.io/badge/Coda-14151f?style=for-the-badge&logo=coda&logoColor=4fd1c5" alt="Coda" />
+  <img src="https://img.shields.io/badge/Supabase-14151f?style=for-the-badge&logo=supabase&logoColor=4fd1c5" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Claude-14151f?style=for-the-badge&logo=claude&logoColor=ffb86b" alt="Claude" />
   <img src="https://img.shields.io/badge/Prisma-14151f?style=for-the-badge&logo=prisma&logoColor=a78bfa" alt="Prisma" />
   <img src="https://img.shields.io/badge/PostgreSQL-14151f?style=for-the-badge&logo=postgresql&logoColor=60a5fa" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/Railway-14151f?style=for-the-badge&logo=railway&logoColor=e8e6f0" alt="Railway" />
