@@ -1,24 +1,51 @@
+<div align="center">
 
-#### Ola! Venha conhecer um pouco do meu trabalho, seja bem vindo ao meu github 👋
+<img src="profile/header.svg" width="100%" alt="Agnes Samira — Dev Low-Code na Auvo Tecnologia" />
 
-#### 💻 *Desenvolvedora No/Low-Code especializada em Bubble, Supabase e WeWeb.*
-#### 🎓 *Atualmente, sou estudante de Sistemas de Informação na Faculdade Estácio.*
-#### 🎉 *Formada em Logística, enxergo um enorme potencial na aplicação da tecnologia para otimizar processos e criar soluções inovadoras.*
-#### 🚀 *Atuo no desenvolvimento de aplicações escaláveis, integrações com APIs e modelagem de banco de dados, sempre buscando eficiência e inovação.*
-#### 😊 *Agradeço sua visita e espero que tenhamos oportunidades de trabalharmos juntos no futuro!*
+<br/>
 
+<a href="https://www.linkedin.com/in/agnes-samira-4878761b7/"><img src="https://img.shields.io/badge/LINKEDIN-14151f?style=for-the-badge&logo=linkedin&logoColor=ff5fa2" alt="LinkedIn" /></a>
+<a href="mailto:agnessamira.dev@gmail.com"><img src="https://img.shields.io/badge/E--MAIL-ff5fa2?style=for-the-badge&logo=gmail&logoColor=0d0e14" alt="E-mail" /></a>
+<a href="https://github.com/euagnes?tab=repositories"><img src="https://img.shields.io/badge/REPOSITÓRIOS-14151f?style=for-the-badge&logo=github&logoColor=4fd1c5" alt="Repositórios" /></a>
 
-  
-  
-<h4 align="center"> Sou completamente acessivel e aceito sugestões para meu aprimoramento, para entrar em contato comigo Acesse minhas Redes Sociais <BR>👇🏻 </h4>
-   
-  <div align="center"> 
-    <a href = "mailto:agnessamira.dev@gmail.com">
-      <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank">
-    </a> 
-    <a href="https://www.linkedin.com/in/agnes-samira-4878761b7/" target="_blank">
-      <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank">
-    </a>
-  </div>
-  
+</div>
 
+## <img src="profile/title-about.svg" width="880" alt="01 / Sobre" />
+
+<p align="center">
+  <img src="profile/about-card.svg" width="880" alt="Dev no time de Low-Code da Auvo Tecnologia. Trabalho com automações, integrações e ferramentas internas." />
+</p>
+
+## <img src="profile/title-integrations.svg" width="880" alt="02 / Integrações" />
+
+◆ **CRM E ATENDIMENTO**<br>
+<kbd>HubSpot</kbd> <kbd>CloudChat (Chatwoot)</kbd> <kbd>Auvo API v2</kbd>
+
+◆ **FINANCEIRO**<br>
+<kbd>QI Tech</kbd> <kbd>Superlógica</kbd> <kbd>Clicksign</kbd>
+
+◆ **DADOS E DOCUMENTOS**<br>
+<kbd>BigQuery</kbd> <kbd>Looker Studio</kbd> <kbd>Google Docs</kbd> <kbd>Google Drive</kbd> <kbd>Airtable</kbd>
+
+## <img src="profile/title-stack.svg" width="880" alt="03 / Tecnologias" />
+
+<p align="center">
+  <img src="https://img.shields.io/badge/n8n-14151f?style=for-the-badge&logo=n8n&logoColor=ff5fa2" alt="n8n" />
+  <img src="https://img.shields.io/badge/Make-14151f?style=for-the-badge&logo=make&logoColor=ffb86b" alt="Make" />
+  <img src="https://img.shields.io/badge/Coda-14151f?style=for-the-badge&logo=coda&logoColor=4fd1c5" alt="Coda" />
+  <img src="https://img.shields.io/badge/Prisma-14151f?style=for-the-badge&logo=prisma&logoColor=a78bfa" alt="Prisma" />
+  <img src="https://img.shields.io/badge/PostgreSQL-14151f?style=for-the-badge&logo=postgresql&logoColor=60a5fa" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Railway-14151f?style=for-the-badge&logo=railway&logoColor=e8e6f0" alt="Railway" />
+  <img src="https://img.shields.io/badge/BigQuery-14151f?style=for-the-badge&logo=googlebigquery&logoColor=60a5fa" alt="BigQuery" />
+</p>
+
+## <img src="profile/title-contact.svg" width="880" alt="04 / Contato" />
+
+<div align="center">
+
+<p><em>Aberta a conversas sobre automação, integrações e low-code.</em></p>
+
+<a href="https://www.linkedin.com/in/agnes-samira-4878761b7/">LinkedIn</a> ·
+<a href="mailto:agnessamira.dev@gmail.com">E-mail</a>
+
+</div>
