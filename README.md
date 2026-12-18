@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="profile/header.svg" width="100%" alt="Agnes Samira — Desenvolvedora Full Stack (TypeScript, Node.js, React, PostgreSQL)" />
+<img src="profile/header.svg" width="100%" alt="Agnes Samira — Desenvolvedora (TypeScript, Node.js, React, PostgreSQL)" />
 
 <br/>
 
@@ -13,7 +13,7 @@
 ## <img src="profile/title-about.svg" width="880" alt="01 / Sobre" />
 
 <p align="center">
-  <img src="profile/about-card.svg" width="880" alt="Desenvolvedora full stack com mais de 3 anos criando aplicações web, serviços back-end e integrações entre sistemas. Uso IA no dia a dia para desenvolver e automatizar." />
+  <img src="profile/about-card.svg" width="880" alt="Desenvolvedora com mais de 3 anos criando aplicações web, serviços back-end e integrações entre sistemas. Uso IA no dia a dia para desenvolver e automatizar." />
 </p>
 
 ## <img src="profile/title-projects.svg" width="880" alt="02 / Projetos" />
@@ -63,7 +63,7 @@
 
 <div align="center">
 
-<p><em>Aberta a oportunidades como desenvolvedora full stack.</em></p>
+<p><em>Aberta a oportunidades e boas conversas sobre desenvolvimento.</em></p>
 
 <a href="https://www.linkedin.com/in/euagnes/">LinkedIn</a> ·
 <a href="https://euagnes.github.io">Portfólio</a> ·

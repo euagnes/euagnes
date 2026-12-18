@@ -7,7 +7,7 @@ CONFIG = {
     "first": "Agnes",
     "last": "Samira",
     "status": "online · Juiz de Fora, MG",
-    "subtitle": "DESENVOLVEDORA FULL STACK · TYPESCRIPT · NODE.JS",
+    "subtitle": "DESENVOLVEDORA · TYPESCRIPT · NODE.JS · IA",
     "tags": "BACK-END · FRONT-END · INTEGRAÇÕES · IA",
     "typing": [
         "construindo APIs REST com Node.js e TypeScript",
@@ -16,8 +16,8 @@ CONFIG = {
         "criando agentes de IA com Claude",
     ],
     "about": [
-        "Desenvolvedora full stack com mais de 3 anos criando aplicações",
-        "web, serviços back-end e integrações entre sistemas.",
+        "Desenvolvedora com mais de 3 anos criando aplicações web,",
+        "serviços back-end e integrações entre sistemas.",
         "Uso IA no dia a dia para desenvolver e automatizar.",
     ],
     "rows": [
@@ -69,22 +69,19 @@ def header():
     code = [
         [("const ", C1), ("agnes", C2), (" = {", TXT)],
         [("  local", K), (": ", P), ('"Juiz de Fora, MG"', S), (",", P)],
-        [("  estudo", K), (": ", P), ('"Sistemas de Informação"', S), (",", P)],
-        [("  cargo", K), (": ", P), ('"Dev Full Stack"', S), (",", P)],
         [("  stack", K), (": [", P), ('"TS"', S), (", ", P), ('"Node"', S), (", ", P), ('"React"', S), ("],", P)],
-        [("  dados", K), (": [", P), ('"PostgreSQL"', S), (", ", P), ('"BigQuery"', S), ("],", P)],
-        [("  ia", K), (": ", P), ('"Claude Code + agentes"', S), (",", P)],
+        [("  foco", K), (": ", P), ('"integrações + IA"', S), (",", P)],
         [("}", TXT)],
     ]
     code_svg = []
     for i, parts in enumerate(code):
-        y = 98 + i * 23
+        y = 122 + i * 30
         spans = "".join(f'<tspan fill="{c}">{escape(t)}</tspan>' for t, c in parts)
         code_svg.append(f'<g class="ln" style="animation-delay:{0.2 + i*0.18:.2f}s">'
                         f'<text x="616" y="{y}" text-anchor="end" font-family="{MONO}" font-size="11" fill="#4b4d63">{i+1}</text>'
-                        f'<text x="630" y="{y}" font-family="{MONO}" font-size="12.5" xml:space="preserve">{spans}</text></g>')
-    last_y = 98 + (len(code) - 1) * 23
-    code_svg.append(f'<rect class="blink" x="640" y="{last_y-12}" width="8" height="15" fill="{C1}"/>')
+                        f'<text x="630" y="{y}" font-family="{MONO}" font-size="14" xml:space="preserve">{spans}</text></g>')
+    last_y = 122 + (len(code) - 1) * 30
+    code_svg.append(f'<rect class="blink" x="643" y="{last_y-13}" width="9" height="17" fill="{C1}"/>')
 
     svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="{CONFIG['first']} {CONFIG['last']}">
 <style>

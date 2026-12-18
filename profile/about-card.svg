@@ -2,7 +2,7 @@
 <style>.r{opacity:0;animation:in .6s ease-out forwards}@keyframes in{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:none}}</style>
 <rect x=".5" y=".5" width="879" height="373" rx="14" fill="#0d0e14" stroke="#262838"/>
 <path d="M14 30 V14 H30 M850 14 H866 V30" fill="none" stroke="#262838" stroke-width="2"/>
-<text x="40" y="62" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="17" fill="#e8e6f0">Desenvolvedora full stack com mais de 3 anos criando aplicações</text><text x="40" y="90" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="17" fill="#e8e6f0">web, serviços back-end e integrações entre sistemas.</text><text x="40" y="118" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="17" fill="#e8e6f0">Uso IA no dia a dia para desenvolver e automatizar.</text>
+<text x="40" y="62" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="17" fill="#e8e6f0">Desenvolvedora com mais de 3 anos criando aplicações web,</text><text x="40" y="90" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="17" fill="#e8e6f0">serviços back-end e integrações entre sistemas.</text><text x="40" y="118" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="17" fill="#e8e6f0">Uso IA no dia a dia para desenvolver e automatizar.</text>
 <rect x="40" y="156" width="54" height="4" rx="2" fill="#ff5fa2"/>
 <line x1="100" y1="158" x2="840" y2="158" stroke="#262838"/>
 
