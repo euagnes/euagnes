@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="header.svg" width="100%" alt="Agnes Samira — Dev Low-Code na Auvo Tecnologia" />
+<img src="profile/header.svg" width="100%" alt="Agnes Samira — Dev Low-Code na Auvo Tecnologia" />
 
 <br/>
 
@@ -10,13 +10,13 @@
 
 </div>
 
-## <img src="title-about.svg" width="880" alt="01 / Sobre" />
+## <img src="profile/title-about.svg" width="880" alt="01 / Sobre" />
 
 <p align="center">
-  <img src="about-card.svg" width="880" alt="Dev no time de Low-Code da Auvo Tecnologia. Trabalho com automações, integrações e ferramentas internas." />
+  <img src="profile/about-card.svg" width="880" alt="Dev no time de Low-Code da Auvo Tecnologia. Trabalho com automações, integrações e ferramentas internas." />
 </p>
 
-## <img src="title-integrations.svg" width="880" alt="02 / Integrações" />
+## <img src="profile/title-integrations.svg" width="880" alt="02 / Integrações" />
 
 ◆ **ATENDIMENTO E OPERAÇÃO**<br>
 <kbd>Auvo API v2</kbd> <kbd>CloudChat (Chatwoot)</kbd>
@@ -27,7 +27,7 @@
 ◆ **DADOS E DOCUMENTOS**<br>
 <kbd>BigQuery</kbd> <kbd>Looker Studio</kbd> <kbd>Google Docs</kbd> <kbd>Google Drive</kbd> <kbd>Airtable</kbd>
 
-## <img src="title-stack.svg" width="880" alt="03 / Tecnologias" />
+## <img src="profile/title-stack.svg" width="880" alt="03 / Tecnologias" />
 
 <p align="center">
   <img src="https://img.shields.io/badge/n8n-14151f?style=for-the-badge&logo=n8n&logoColor=ff5fa2" alt="n8n" />
@@ -40,7 +40,7 @@
   <img src="https://img.shields.io/badge/BigQuery-14151f?style=for-the-badge&logo=googlebigquery&logoColor=60a5fa" alt="BigQuery" />
 </p>
 
-## <img src="title-contact.svg" width="880" alt="04 / Contato" />
+## <img src="profile/title-contact.svg" width="880" alt="04 / Contato" />
 
 <div align="center">
 
