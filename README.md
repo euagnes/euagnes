@@ -53,7 +53,22 @@ Landing pages e temas WordPress sob medida a partir do Figma, com SEO local e fo
   <img src="https://img.shields.io/badge/Figma-14151f?style=for-the-badge&logo=figma&logoColor=a78bfa" alt="Figma" />
 </p>
 
-## <img src="title-contact.svg" width="880" alt="04 / Contato" />
+## <img src="title-stats.svg" width="880" alt="04 / Atividade" />
+
+<p align="center">
+  <img src="stats.svg" width="880" alt="Estatísticas do GitHub, incluindo repositórios privados" />
+</p>
+<p align="center">
+  <img src="langs.svg" width="880" alt="Linguagens mais usadas" />
+</p>
+<p align="center">
+  <img src="heatmap.svg" width="880" alt="Contribuições no último ano" />
+</p>
+<p align="center">
+  <img src="heatmap-3d.svg" width="880" alt="Contribuições no último ano em 3D" />
+</p>
+
+## <img src="title-contact.svg" width="880" alt="05 / Contato" />
 
 <div align="center">
 
