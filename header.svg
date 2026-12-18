@@ -9,26 +9,26 @@
 .glow{animation:glow 6s ease-in-out infinite alternate}
 @keyframes glow{from{opacity:.35}to{opacity:.7}}
 
-@keyframes t0{0%,0.00%{width:0}10.00%,20.00%{width:288.0px}23.12%,100%{width:0}}
-@keyframes c0{0%,0.00%{transform:translateX(0)}10.00%,20.00%{transform:translateX(288.0px)}23.12%,100%{transform:translateX(0)}}
+@keyframes t0{0%,0.00%{width:0}10.00%,20.00%{width:441.6px}23.12%,100%{width:0}}
+@keyframes c0{0%,0.00%{transform:translateX(0)}10.00%,20.00%{transform:translateX(441.6px)}23.12%,100%{transform:translateX(0)}}
 @keyframes v0{0%,0.00%{opacity:0}0.01%,23.12%{opacity:1}23.14%,100%{opacity:0}}
-#m0{animation:t0 16.0s steps(30) infinite}
-#k0{animation:c0 16.0s steps(30) infinite, v0 16.0s linear infinite}
-@keyframes t1{0%,25.00%{width:0}35.00%,45.00%{width:326.4px}48.12%,100%{width:0}}
-@keyframes c1{0%,25.00%{transform:translateX(0)}35.00%,45.00%{transform:translateX(326.4px)}48.12%,100%{transform:translateX(0)}}
+#m0{animation:t0 16.0s steps(46) infinite}
+#k0{animation:c0 16.0s steps(46) infinite, v0 16.0s linear infinite}
+@keyframes t1{0%,25.00%{width:0}35.00%,45.00%{width:374.4px}48.12%,100%{width:0}}
+@keyframes c1{0%,25.00%{transform:translateX(0)}35.00%,45.00%{transform:translateX(374.4px)}48.12%,100%{transform:translateX(0)}}
 @keyframes v1{0%,25.00%{opacity:0}25.01%,48.12%{opacity:1}48.13%,100%{opacity:0}}
-#m1{animation:t1 16.0s steps(34) infinite}
-#k1{animation:c1 16.0s steps(34) infinite, v1 16.0s linear infinite}
-@keyframes t2{0%,50.00%{width:0}60.00%,70.00%{width:403.2px}73.12%,100%{width:0}}
-@keyframes c2{0%,50.00%{transform:translateX(0)}60.00%,70.00%{transform:translateX(403.2px)}73.12%,100%{transform:translateX(0)}}
+#m1{animation:t1 16.0s steps(39) infinite}
+#k1{animation:c1 16.0s steps(39) infinite, v1 16.0s linear infinite}
+@keyframes t2{0%,50.00%{width:0}60.00%,70.00%{width:374.4px}73.12%,100%{width:0}}
+@keyframes c2{0%,50.00%{transform:translateX(0)}60.00%,70.00%{transform:translateX(374.4px)}73.12%,100%{transform:translateX(0)}}
 @keyframes v2{0%,50.00%{opacity:0}50.01%,73.12%{opacity:1}73.14%,100%{opacity:0}}
-#m2{animation:t2 16.0s steps(42) infinite}
-#k2{animation:c2 16.0s steps(42) infinite, v2 16.0s linear infinite}
-@keyframes t3{0%,75.00%{width:0}85.00%,95.00%{width:316.8px}98.12%,100%{width:0}}
-@keyframes c3{0%,75.00%{transform:translateX(0)}85.00%,95.00%{transform:translateX(316.8px)}98.12%,100%{transform:translateX(0)}}
+#m2{animation:t2 16.0s steps(39) infinite}
+#k2{animation:c2 16.0s steps(39) infinite, v2 16.0s linear infinite}
+@keyframes t3{0%,75.00%{width:0}85.00%,95.00%{width:307.2px}98.12%,100%{width:0}}
+@keyframes c3{0%,75.00%{transform:translateX(0)}85.00%,95.00%{transform:translateX(307.2px)}98.12%,100%{transform:translateX(0)}}
 @keyframes v3{0%,75.00%{opacity:0}75.01%,98.12%{opacity:1}98.14%,100%{opacity:0}}
-#m3{animation:t3 16.0s steps(33) infinite}
-#k3{animation:c3 16.0s steps(33) infinite, v3 16.0s linear infinite}
+#m3{animation:t3 16.0s steps(32) infinite}
+#k3{animation:c3 16.0s steps(32) infinite, v3 16.0s linear infinite}
 </style>
 <defs>
   <linearGradient id="name" x1="0" x2="1"><stop offset="0" stop-color="#ff5fa2"/><stop offset="1" stop-color="#ffb86b"/></linearGradient>
@@ -46,58 +46,58 @@
 <rect x=".5" y=".5" width="999" height="319" rx="18" fill="none" stroke="#262838"/>
 
 <circle class="dot" cx="50" cy="52" r="4" fill="#4fd1c5"/>
-<text x="62" y="56" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="12" fill="#8b8aa0">~/euagnes · online · executando workflows</text>
+<text x="62" y="56" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="12" fill="#8b8aa0">~/euagnes · online · Juiz de Fora, MG</text>
 
 <text x="48" y="132" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="64" font-weight="800" letter-spacing="-1.5" fill="#e8e6f0">Agnes <tspan fill="url(#name)">Samira</tspan></text>
 <rect x="50" y="150" width="90" height="4" rx="2" fill="#ff5fa2"/><rect x="146" y="150" width="34" height="4" rx="2" fill="#ffb86b"/>
-<text x="50" y="182" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="12" font-weight="700" letter-spacing="1.6" fill="#ff5fa2">DEV LOW-CODE · AUVO TECNOLOGIA · SISTEMAS DE INFORMAÇÃO</text>
+<text x="50" y="182" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="12" font-weight="700" letter-spacing="1.6" fill="#ff5fa2">DESENVOLVEDORA FULL STACK · TYPESCRIPT · NODE.JS</text>
 <text x="50" y="218" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="16" font-weight="700" fill="#4fd1c5">›</text>
 
   <clipPath id="clip0"><rect id="m0" x="76" y="200" height="26" width="0"/></clipPath>
-  <text clip-path="url(#clip0)" x="76" y="218" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="16" fill="#e8e6f0" textLength="288.0" lengthAdjust="spacingAndGlyphs">conectando APIs com n8n e Make</text>
+  <text clip-path="url(#clip0)" x="76" y="218" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="16" fill="#e8e6f0" textLength="441.6" lengthAdjust="spacingAndGlyphs">construindo APIs REST com Node.js e TypeScript</text>
   <g id="k0"><rect class="blink" x="78" y="203" width="9" height="19" fill="#ff5fa2"/></g>
   <clipPath id="clip1"><rect id="m1" x="76" y="200" height="26" width="0"/></clipPath>
-  <text clip-path="url(#clip1)" x="76" y="218" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="16" fill="#e8e6f0" textLength="326.4" lengthAdjust="spacingAndGlyphs">automatizando o financeiro da Auvo</text>
+  <text clip-path="url(#clip1)" x="76" y="218" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="16" fill="#e8e6f0" textLength="374.4" lengthAdjust="spacingAndGlyphs">integrando sistemas com webhooks e APIs</text>
   <g id="k1"><rect class="blink" x="78" y="203" width="9" height="19" fill="#ff5fa2"/></g>
   <clipPath id="clip2"><rect id="m2" x="76" y="200" height="26" width="0"/></clipPath>
-  <text clip-path="url(#clip2)" x="76" y="218" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="16" fill="#e8e6f0" textLength="403.2" lengthAdjust="spacingAndGlyphs">construindo ferramentas internas no LowHub</text>
+  <text clip-path="url(#clip2)" x="76" y="218" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="16" fill="#e8e6f0" textLength="374.4" lengthAdjust="spacingAndGlyphs">criando dashboards com React e BigQuery</text>
   <g id="k2"><rect class="blink" x="78" y="203" width="9" height="19" fill="#ff5fa2"/></g>
   <clipPath id="clip3"><rect id="m3" x="76" y="200" height="26" width="0"/></clipPath>
-  <text clip-path="url(#clip3)" x="76" y="218" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="16" fill="#e8e6f0" textLength="316.8" lengthAdjust="spacingAndGlyphs">transformando planilha em sistema</text>
+  <text clip-path="url(#clip3)" x="76" y="218" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="16" fill="#e8e6f0" textLength="307.2" lengthAdjust="spacingAndGlyphs">criando agentes de IA com Claude</text>
   <g id="k3"><rect class="blink" x="78" y="203" width="9" height="19" fill="#ff5fa2"/></g>
-<text x="50" y="270" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="11" letter-spacing="2" fill="#8b8aa0" fill-opacity=".8">AUTOMAÇÃO · INTEGRAÇÕES · APIs · DADOS</text>
+<text x="50" y="270" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="11" letter-spacing="2" fill="#8b8aa0" fill-opacity=".8">BACK-END · FRONT-END · INTEGRAÇÕES · IA</text>
 
 <rect x="596" y="40" width="380" height="250" rx="14" fill="#0f1018" fill-opacity=".85" stroke="#262838"/>
 <circle cx="616" cy="60" r="5" fill="#ff5f57"/><circle cx="632" cy="60" r="5" fill="#febc2e"/><circle cx="648" cy="60" r="5" fill="#28c840"/>
-<text x="786" y="64" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="11" fill="#8b8aa0">integracao.workflow</text>
+<text x="786" y="64" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="11" fill="#8b8aa0">fullstack.ts</text>
 <path d="M756 117 L816 117 M886 146 L886 162 Q886 172 876 172 L696 172 Q686 172 686 182 L686 198 M756 227 L816 227" fill="none" stroke="#262838" stroke-width="2" stroke-dasharray="4 4"/>
 
   <g>
     <rect x="616" y="88" width="140" height="58" rx="12" fill="#14151f" stroke="#262838"/>
     <rect x="616" y="88" width="5" height="58" rx="2.5" fill="#4fd1c5"/>
-    <text x="636" y="115" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700" fill="#e8e6f0">Webhook</text>
-    <text x="636" y="134" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="11" fill="#8b8aa0">trigger</text>
+    <text x="636" y="115" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700" fill="#e8e6f0">React</text>
+    <text x="636" y="134" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="11" fill="#8b8aa0">dashboard.tsx</text>
     <circle class="ok ok0" cx="740" cy="104" r="5" fill="#4fd1c5"/>
   </g>
   <g>
     <rect x="816" y="88" width="140" height="58" rx="12" fill="#14151f" stroke="#262838"/>
     <rect x="816" y="88" width="5" height="58" rx="2.5" fill="#ffb86b"/>
-    <text x="836" y="115" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700" fill="#e8e6f0">Auvo API</text>
-    <text x="836" y="134" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="11" fill="#8b8aa0">GET /tasks</text>
+    <text x="836" y="115" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700" fill="#e8e6f0">Node API</text>
+    <text x="836" y="134" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="11" fill="#8b8aa0">GET /api/dados</text>
     <circle class="ok ok1" cx="940" cy="104" r="5" fill="#4fd1c5"/>
   </g>
   <g>
     <rect x="616" y="198" width="140" height="58" rx="12" fill="#14151f" stroke="#262838"/>
     <rect x="616" y="198" width="5" height="58" rx="2.5" fill="#a78bfa"/>
     <text x="636" y="225" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700" fill="#e8e6f0">AI Agent</text>
-    <text x="636" y="244" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="11" fill="#8b8aa0">claude · resume</text>
+    <text x="636" y="244" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="11" fill="#8b8aa0">claude · LLM</text>
     <circle class="ok ok2" cx="740" cy="214" r="5" fill="#4fd1c5"/>
   </g>
   <g>
     <rect x="816" y="198" width="140" height="58" rx="12" fill="#14151f" stroke="#262838"/>
     <rect x="816" y="198" width="5" height="58" rx="2.5" fill="#ff5fa2"/>
-    <text x="836" y="225" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700" fill="#e8e6f0">Supabase</text>
-    <text x="836" y="244" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="11" fill="#8b8aa0">insert</text>
+    <text x="836" y="225" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700" fill="#e8e6f0">PostgreSQL</text>
+    <text x="836" y="244" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="11" fill="#8b8aa0">prisma.upsert</text>
     <circle class="ok ok3" cx="940" cy="214" r="5" fill="#4fd1c5"/>
   </g>
 <circle r="5" fill="#ffb86b">
@@ -106,5 +106,5 @@
 <circle r="11" fill="#ffb86b" fill-opacity=".18">
   <animateMotion dur="3.6s" repeatCount="indefinite" path="M756 117 L816 117 L886 117 L886 172 L686 172 L686 227 L756 227 L816 227" keyPoints="0;1;1" keyTimes="0;.6;1" calcMode="linear"/>
 </circle>
-<text x="786" y="278" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="10" fill="#8b8aa0">✓ execução concluída · 200 OK</text>
+<text x="786" y="278" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="10" fill="#8b8aa0">✓ 200 OK · em produção</text>
 </svg>

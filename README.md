@@ -1,52 +1,66 @@
 <div align="center">
 
-<img src="profile/header.svg" width="100%" alt="Agnes Samira — Dev Low-Code na Auvo Tecnologia" />
+<img src="header.svg" width="100%" alt="Agnes Samira — Desenvolvedora Full Stack (TypeScript, Node.js, React, PostgreSQL)" />
 
 <br/>
 
-<a href="https://www.linkedin.com/in/agnes-samira-4878761b7/"><img src="https://img.shields.io/badge/LINKEDIN-14151f?style=for-the-badge&logo=linkedin&logoColor=ff5fa2" alt="LinkedIn" /></a>
-<a href="mailto:agnessamira.dev@gmail.com"><img src="https://img.shields.io/badge/E--MAIL-ff5fa2?style=for-the-badge&logo=gmail&logoColor=0d0e14" alt="E-mail" /></a>
-<a href="https://github.com/euagnes?tab=repositories"><img src="https://img.shields.io/badge/REPOSITÓRIOS-14151f?style=for-the-badge&logo=github&logoColor=4fd1c5" alt="Repositórios" /></a>
+<a href="https://www.linkedin.com/in/euagnes/"><img src="https://img.shields.io/badge/LINKEDIN-14151f?style=for-the-badge&logo=linkedin&logoColor=ff5fa2" alt="LinkedIn" /></a>
+<a href="https://euagnes.github.io"><img src="https://img.shields.io/badge/PORTFÓLIO-ff5fa2?style=for-the-badge&logo=githubpages&logoColor=0d0e14" alt="Portfólio" /></a>
+<a href="mailto:agnessamira.dev@gmail.com"><img src="https://img.shields.io/badge/E--MAIL-14151f?style=for-the-badge&logo=gmail&logoColor=4fd1c5" alt="E-mail" /></a>
 
 </div>
 
-## <img src="profile/title-about.svg" width="880" alt="01 / Sobre" />
+## <img src="title-about.svg" width="880" alt="01 / Sobre" />
 
 <p align="center">
-  <img src="profile/about-card.svg" width="880" alt="Dev no time de Low-Code da Auvo Tecnologia. Trabalho com automações, integrações e ferramentas internas." />
+  <img src="about-card.svg" width="880" alt="Desenvolvedora full stack com mais de 3 anos criando aplicações web, serviços back-end e integrações entre sistemas. Uso IA no dia a dia para desenvolver e automatizar." />
 </p>
 
-## <img src="profile/title-integrations.svg" width="880" alt="02 / Integrações" />
+## <img src="title-projects.svg" width="880" alt="02 / Projetos" />
 
-◆ **ATENDIMENTO E OPERAÇÃO**<br>
-<kbd>Auvo API v2</kbd> <kbd>CloudChat (Chatwoot)</kbd>
+◆ **Portal financeiro interno** · <kbd>TypeScript</kbd> <kbd>Node.js</kbd> <kbd>PostgreSQL</kbd> <kbd>Prisma</kbd><br>
+Substituiu planilhas e automações soltas: integra CRM, planilhas e sistema de cobrança via APIs REST, concilia pagamentos por CNPJ e tem login Google restrito ao domínio e trilha de auditoria.
 
-◆ **FINANCEIRO**<br>
-<kbd>QI Tech</kbd> <kbd>Superlógica</kbd> <kbd>Clicksign</kbd>
+◆ **BIs e relatórios personalizados** · <kbd>React</kbd> <kbd>BigQuery</kbd> <kbd>APIs REST</kbd><br>
+Indicadores de produtividade, financeiro, equipamentos e chamados, com exportação para PDF e Excel. Inclui um BI padrão com 8 áreas de indicadores e modo TV.
 
-◆ **DADOS E DOCUMENTOS**<br>
-<kbd>BigQuery</kbd> <kbd>Looker Studio</kbd> <kbd>Google Docs</kbd> <kbd>Google Drive</kbd> <kbd>Airtable</kbd>
+◆ **Relatório automático por e-mail** · <kbd>Node.js</kbd> <kbd>jobs agendados</kbd><br>
+Envio agendado, destinatários por cliente e proteção contra envio duplicado, substituindo um fluxo manual.
 
-## <img src="profile/title-stack.svg" width="880" alt="03 / Tecnologias" />
+◆ **Geradores de documentos** · <kbd>PDF</kbd> <kbd>QR Code</kbd><br>
+Ordens de serviço em PDF e etiquetas de equipamento com QR Code integradas a uma API REST.
+
+◆ **Sites e landing pages** · <kbd>React</kbd> <kbd>Tailwind</kbd> <kbd>WordPress</kbd> <kbd>Figma</kbd><br>
+Landing pages e temas WordPress sob medida a partir do Figma, com SEO local e formulários integrados ao WhatsApp.
+
+## <img src="title-stack.svg" width="880" alt="03 / Tecnologias" />
 
 <p align="center">
-  <img src="https://img.shields.io/badge/n8n-14151f?style=for-the-badge&logo=n8n&logoColor=ff5fa2" alt="n8n" />
-  <img src="https://img.shields.io/badge/Make-14151f?style=for-the-badge&logo=make&logoColor=ffb86b" alt="Make" />
+  <img src="https://img.shields.io/badge/TypeScript-14151f?style=for-the-badge&logo=typescript&logoColor=60a5fa" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Node.js-14151f?style=for-the-badge&logo=nodedotjs&logoColor=4fd1c5" alt="Node.js" />
+  <img src="https://img.shields.io/badge/React-14151f?style=for-the-badge&logo=react&logoColor=60a5fa" alt="React" />
+  <img src="https://img.shields.io/badge/Tailwind-14151f?style=for-the-badge&logo=tailwindcss&logoColor=4fd1c5" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/PostgreSQL-14151f?style=for-the-badge&logo=postgresql&logoColor=60a5fa" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Prisma-14151f?style=for-the-badge&logo=prisma&logoColor=a78bfa" alt="Prisma" />
   <img src="https://img.shields.io/badge/Supabase-14151f?style=for-the-badge&logo=supabase&logoColor=4fd1c5" alt="Supabase" />
   <img src="https://img.shields.io/badge/Claude-14151f?style=for-the-badge&logo=claude&logoColor=ffb86b" alt="Claude" />
-  <img src="https://img.shields.io/badge/Prisma-14151f?style=for-the-badge&logo=prisma&logoColor=a78bfa" alt="Prisma" />
-  <img src="https://img.shields.io/badge/PostgreSQL-14151f?style=for-the-badge&logo=postgresql&logoColor=60a5fa" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Railway-14151f?style=for-the-badge&logo=railway&logoColor=e8e6f0" alt="Railway" />
   <img src="https://img.shields.io/badge/BigQuery-14151f?style=for-the-badge&logo=googlebigquery&logoColor=60a5fa" alt="BigQuery" />
+  <img src="https://img.shields.io/badge/Playwright-14151f?style=for-the-badge&logo=playwright&logoColor=4fd1c5" alt="Playwright" />
+  <img src="https://img.shields.io/badge/Git-14151f?style=for-the-badge&logo=git&logoColor=ff5fa2" alt="Git" />
+  <img src="https://img.shields.io/badge/Railway-14151f?style=for-the-badge&logo=railway&logoColor=e8e6f0" alt="Railway" />
+  <img src="https://img.shields.io/badge/Cloudflare-14151f?style=for-the-badge&logo=cloudflare&logoColor=ffb86b" alt="Cloudflare" />
+  <img src="https://img.shields.io/badge/n8n-14151f?style=for-the-badge&logo=n8n&logoColor=ff5fa2" alt="n8n" />
+  <img src="https://img.shields.io/badge/Figma-14151f?style=for-the-badge&logo=figma&logoColor=a78bfa" alt="Figma" />
 </p>
 
-## <img src="profile/title-contact.svg" width="880" alt="04 / Contato" />
+## <img src="title-contact.svg" width="880" alt="04 / Contato" />
 
 <div align="center">
 
-<p><em>Aberta a conversas sobre automação, integrações e low-code.</em></p>
+<p><em>Aberta a oportunidades como desenvolvedora full stack.</em></p>
 
-<a href="https://www.linkedin.com/in/agnes-samira-4878761b7/">LinkedIn</a> ·
+<a href="https://www.linkedin.com/in/euagnes/">LinkedIn</a> ·
+<a href="https://euagnes.github.io">Portfólio</a> ·
 <a href="mailto:agnessamira.dev@gmail.com">E-mail</a>
 
 </div>
