@@ -36,20 +36,13 @@ Landing pages e temas WordPress sob medida a partir do Figma, com SEO local e fo
 ## <img src="profile/title-stack.svg" width="880" alt="03 / Tecnologias" />
 
 <p align="center">
-  <img src="https://img.shields.io/badge/TypeScript-14151f?style=for-the-badge&logo=typescript&logoColor=60a5fa" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Node.js-14151f?style=for-the-badge&logo=nodedotjs&logoColor=4fd1c5" alt="Node.js" />
-  <img src="https://img.shields.io/badge/React-14151f?style=for-the-badge&logo=react&logoColor=60a5fa" alt="React" />
-  <img src="https://img.shields.io/badge/Tailwind-14151f?style=for-the-badge&logo=tailwindcss&logoColor=4fd1c5" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/PostgreSQL-14151f?style=for-the-badge&logo=postgresql&logoColor=60a5fa" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Prisma-14151f?style=for-the-badge&logo=prisma&logoColor=a78bfa" alt="Prisma" />
-  <img src="https://img.shields.io/badge/Supabase-14151f?style=for-the-badge&logo=supabase&logoColor=4fd1c5" alt="Supabase" />
-  <img src="https://img.shields.io/badge/Claude-14151f?style=for-the-badge&logo=claude&logoColor=ffb86b" alt="Claude" />
-  <img src="https://img.shields.io/badge/BigQuery-14151f?style=for-the-badge&logo=googlebigquery&logoColor=60a5fa" alt="BigQuery" />
-  <img src="https://img.shields.io/badge/Git-14151f?style=for-the-badge&logo=git&logoColor=ff5fa2" alt="Git" />
-  <img src="https://img.shields.io/badge/Railway-14151f?style=for-the-badge&logo=railway&logoColor=e8e6f0" alt="Railway" />
-  <img src="https://img.shields.io/badge/Cloudflare-14151f?style=for-the-badge&logo=cloudflare&logoColor=ffb86b" alt="Cloudflare" />
-  <img src="https://img.shields.io/badge/n8n-14151f?style=for-the-badge&logo=n8n&logoColor=ff5fa2" alt="n8n" />
-  <img src="https://img.shields.io/badge/Figma-14151f?style=for-the-badge&logo=figma&logoColor=a78bfa" alt="Figma" />
+  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,react,tailwind,html,css,postgres,prisma,supabase,gcp,git,github,githubactions,cloudflare,wordpress,figma&perline=9&theme=dark" alt="TypeScript, JavaScript, Node.js, React, Tailwind CSS, HTML, CSS, PostgreSQL, Prisma, Supabase, Google Cloud (BigQuery), Git, GitHub, GitHub Actions, Cloudflare, WordPress e Figma" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Claude-242938?style=for-the-badge&logo=claude&logoColor=D97757" alt="Claude" />
+  <img src="https://img.shields.io/badge/n8n-242938?style=for-the-badge&logo=n8n&logoColor=EA4B71" alt="n8n" />
+  <img src="https://img.shields.io/badge/Railway-242938?style=for-the-badge&logo=railway&logoColor=white" alt="Railway" />
 </p>
 
 ## <img src="profile/title-stats.svg" width="880" alt="04 / Atividade" />
