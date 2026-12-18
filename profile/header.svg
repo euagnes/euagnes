@@ -6,6 +6,8 @@
 .ok0{animation-delay:0s} .ok1{animation-delay:.9s} .ok2{animation-delay:2.1s} .ok3{animation-delay:3s}
 @keyframes ok{0%{opacity:.15}8%,70%{opacity:1}85%,100%{opacity:.15}}
 .dot{animation:blink 2s steps(1) infinite}
+.ln{opacity:0;animation:ln .5s ease-out forwards}
+@keyframes ln{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}
 .glow{animation:glow 6s ease-in-out infinite alternate}
 @keyframes glow{from{opacity:.35}to{opacity:.7}}
 
@@ -69,42 +71,7 @@
 
 <rect x="596" y="40" width="380" height="250" rx="14" fill="#0f1018" fill-opacity=".85" stroke="#262838"/>
 <circle cx="616" cy="60" r="5" fill="#ff5f57"/><circle cx="632" cy="60" r="5" fill="#febc2e"/><circle cx="648" cy="60" r="5" fill="#28c840"/>
-<text x="786" y="64" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="11" fill="#8b8aa0">fullstack.ts</text>
-<path d="M756 117 L816 117 M886 146 L886 162 Q886 172 876 172 L696 172 Q686 172 686 182 L686 198 M756 227 L816 227" fill="none" stroke="#262838" stroke-width="2" stroke-dasharray="4 4"/>
-
-  <g>
-    <rect x="616" y="88" width="140" height="58" rx="12" fill="#14151f" stroke="#262838"/>
-    <rect x="616" y="88" width="5" height="58" rx="2.5" fill="#4fd1c5"/>
-    <text x="636" y="115" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700" fill="#e8e6f0">React</text>
-    <text x="636" y="134" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="11" fill="#8b8aa0">dashboard.tsx</text>
-    <circle class="ok ok0" cx="740" cy="104" r="5" fill="#4fd1c5"/>
-  </g>
-  <g>
-    <rect x="816" y="88" width="140" height="58" rx="12" fill="#14151f" stroke="#262838"/>
-    <rect x="816" y="88" width="5" height="58" rx="2.5" fill="#ffb86b"/>
-    <text x="836" y="115" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700" fill="#e8e6f0">Node API</text>
-    <text x="836" y="134" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="11" fill="#8b8aa0">GET /api/dados</text>
-    <circle class="ok ok1" cx="940" cy="104" r="5" fill="#4fd1c5"/>
-  </g>
-  <g>
-    <rect x="616" y="198" width="140" height="58" rx="12" fill="#14151f" stroke="#262838"/>
-    <rect x="616" y="198" width="5" height="58" rx="2.5" fill="#a78bfa"/>
-    <text x="636" y="225" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700" fill="#e8e6f0">AI Agent</text>
-    <text x="636" y="244" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="11" fill="#8b8aa0">claude · LLM</text>
-    <circle class="ok ok2" cx="740" cy="214" r="5" fill="#4fd1c5"/>
-  </g>
-  <g>
-    <rect x="816" y="198" width="140" height="58" rx="12" fill="#14151f" stroke="#262838"/>
-    <rect x="816" y="198" width="5" height="58" rx="2.5" fill="#ff5fa2"/>
-    <text x="836" y="225" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700" fill="#e8e6f0">PostgreSQL</text>
-    <text x="836" y="244" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="11" fill="#8b8aa0">prisma.upsert</text>
-    <circle class="ok ok3" cx="940" cy="214" r="5" fill="#4fd1c5"/>
-  </g>
-<circle r="5" fill="#ffb86b">
-  <animateMotion dur="3.6s" repeatCount="indefinite" path="M756 117 L816 117 L886 117 L886 172 L686 172 L686 227 L756 227 L816 227" keyPoints="0;1;1" keyTimes="0;.6;1" calcMode="linear"/>
-</circle>
-<circle r="11" fill="#ffb86b" fill-opacity=".18">
-  <animateMotion dur="3.6s" repeatCount="indefinite" path="M756 117 L816 117 L886 117 L886 172 L686 172 L686 227 L756 227 L816 227" keyPoints="0;1;1" keyTimes="0;.6;1" calcMode="linear"/>
-</circle>
-<text x="786" y="278" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="10" fill="#8b8aa0">✓ 200 OK · em produção</text>
+<text x="786" y="64" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="11" fill="#8b8aa0">agnes.ts</text>
+<line x1="596" y1="76" x2="976" y2="76" stroke="#262838"/>
+<g class="ln" style="animation-delay:0.20s"><text x="616" y="98" text-anchor="end" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="11" fill="#4b4d63">1</text><text x="630" y="98" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve"><tspan fill="#ff5fa2">const </tspan><tspan fill="#ffb86b">agnes</tspan><tspan fill="#e8e6f0"> = {</tspan></text></g><g class="ln" style="animation-delay:0.38s"><text x="616" y="121" text-anchor="end" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="11" fill="#4b4d63">2</text><text x="630" y="121" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve"><tspan fill="#4fd1c5">  local</tspan><tspan fill="#8b8aa0">: </tspan><tspan fill="#ffb86b">&quot;Juiz de Fora, MG&quot;</tspan><tspan fill="#8b8aa0">,</tspan></text></g><g class="ln" style="animation-delay:0.56s"><text x="616" y="144" text-anchor="end" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="11" fill="#4b4d63">3</text><text x="630" y="144" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve"><tspan fill="#4fd1c5">  estudo</tspan><tspan fill="#8b8aa0">: </tspan><tspan fill="#ffb86b">&quot;Sistemas de Informação&quot;</tspan><tspan fill="#8b8aa0">,</tspan></text></g><g class="ln" style="animation-delay:0.74s"><text x="616" y="167" text-anchor="end" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="11" fill="#4b4d63">4</text><text x="630" y="167" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve"><tspan fill="#4fd1c5">  cargo</tspan><tspan fill="#8b8aa0">: </tspan><tspan fill="#ffb86b">&quot;Dev Full Stack&quot;</tspan><tspan fill="#8b8aa0">,</tspan></text></g><g class="ln" style="animation-delay:0.92s"><text x="616" y="190" text-anchor="end" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="11" fill="#4b4d63">5</text><text x="630" y="190" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve"><tspan fill="#4fd1c5">  stack</tspan><tspan fill="#8b8aa0">: [</tspan><tspan fill="#ffb86b">&quot;TS&quot;</tspan><tspan fill="#8b8aa0">, </tspan><tspan fill="#ffb86b">&quot;Node&quot;</tspan><tspan fill="#8b8aa0">, </tspan><tspan fill="#ffb86b">&quot;React&quot;</tspan><tspan fill="#8b8aa0">],</tspan></text></g><g class="ln" style="animation-delay:1.10s"><text x="616" y="213" text-anchor="end" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="11" fill="#4b4d63">6</text><text x="630" y="213" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve"><tspan fill="#4fd1c5">  dados</tspan><tspan fill="#8b8aa0">: [</tspan><tspan fill="#ffb86b">&quot;PostgreSQL&quot;</tspan><tspan fill="#8b8aa0">, </tspan><tspan fill="#ffb86b">&quot;BigQuery&quot;</tspan><tspan fill="#8b8aa0">],</tspan></text></g><g class="ln" style="animation-delay:1.28s"><text x="616" y="236" text-anchor="end" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="11" fill="#4b4d63">7</text><text x="630" y="236" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve"><tspan fill="#4fd1c5">  ia</tspan><tspan fill="#8b8aa0">: </tspan><tspan fill="#ffb86b">&quot;Claude Code + agentes&quot;</tspan><tspan fill="#8b8aa0">,</tspan></text></g><g class="ln" style="animation-delay:1.46s"><text x="616" y="259" text-anchor="end" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="11" fill="#4b4d63">8</text><text x="630" y="259" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="12.5" xml:space="preserve"><tspan fill="#e8e6f0">}</tspan></text></g><rect class="blink" x="640" y="247" width="8" height="15" fill="#ff5fa2"/>
 </svg>

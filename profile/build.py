@@ -64,22 +64,27 @@ def header():
   <text clip-path="url(#clip{i})" x="76" y="218" font-family="{MONO}" font-size="16" fill="{TXT}" textLength="{w:.1f}" lengthAdjust="spacingAndGlyphs">{escape(t)}</text>
   <g id="k{i}"><rect class="blink" x="78" y="203" width="9" height="19" fill="{C1}"/></g>""")
 
-    # mini workflow à direita
-    nodes = [("React", "dashboard.tsx", 616, 88, C3), ("Node API", "GET /api/dados", 816, 88, C2),
-             ("AI Agent", "claude · LLM", 616, 198, "#a78bfa"), ("PostgreSQL", "prisma.upsert", 816, 198, C1)]
-    nw, nh = 140, 58
-    node_svg = []
-    for k, (name, sub, x, y, col) in enumerate(nodes):
-        node_svg.append(f"""
-  <g>
-    <rect x="{x}" y="{y}" width="{nw}" height="{nh}" rx="12" fill="{PANEL}" stroke="{LINE}"/>
-    <rect x="{x}" y="{y}" width="5" height="{nh}" rx="2.5" fill="{col}"/>
-    <text x="{x+20}" y="{y+27}" font-family="{SANS}" font-size="15" font-weight="700" fill="{TXT}">{name}</text>
-    <text x="{x+20}" y="{y+46}" font-family="{MONO}" font-size="11" fill="{MUTED}">{sub}</text>
-    <circle class="ok ok{k}" cx="{x+nw-16}" cy="{y+16}" r="5" fill="{C3}"/>
-  </g>""")
-    path = "M756 117 L816 117 M886 146 L886 162 Q886 172 876 172 L696 172 Q686 172 686 182 L686 198 M756 227 L816 227"
-    packet = "M756 117 L816 117 L886 117 L886 172 L686 172 L686 227 L756 227 L816 227"
+    # janela de código à direita
+    K, S, P = C3, C2, MUTED          # cor de chave, string e pontuação
+    code = [
+        [("const ", C1), ("agnes", C2), (" = {", TXT)],
+        [("  local", K), (": ", P), ('"Juiz de Fora, MG"', S), (",", P)],
+        [("  estudo", K), (": ", P), ('"Sistemas de Informação"', S), (",", P)],
+        [("  cargo", K), (": ", P), ('"Dev Full Stack"', S), (",", P)],
+        [("  stack", K), (": [", P), ('"TS"', S), (", ", P), ('"Node"', S), (", ", P), ('"React"', S), ("],", P)],
+        [("  dados", K), (": [", P), ('"PostgreSQL"', S), (", ", P), ('"BigQuery"', S), ("],", P)],
+        [("  ia", K), (": ", P), ('"Claude Code + agentes"', S), (",", P)],
+        [("}", TXT)],
+    ]
+    code_svg = []
+    for i, parts in enumerate(code):
+        y = 98 + i * 23
+        spans = "".join(f'<tspan fill="{c}">{escape(t)}</tspan>' for t, c in parts)
+        code_svg.append(f'<g class="ln" style="animation-delay:{0.2 + i*0.18:.2f}s">'
+                        f'<text x="616" y="{y}" text-anchor="end" font-family="{MONO}" font-size="11" fill="#4b4d63">{i+1}</text>'
+                        f'<text x="630" y="{y}" font-family="{MONO}" font-size="12.5" xml:space="preserve">{spans}</text></g>')
+    last_y = 98 + (len(code) - 1) * 23
+    code_svg.append(f'<rect class="blink" x="640" y="{last_y-12}" width="8" height="15" fill="{C1}"/>')
 
     svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="{CONFIG['first']} {CONFIG['last']}">
 <style>
@@ -89,6 +94,8 @@ def header():
 .ok0{{animation-delay:0s}} .ok1{{animation-delay:.9s}} .ok2{{animation-delay:2.1s}} .ok3{{animation-delay:3s}}
 @keyframes ok{{0%{{opacity:.15}}8%,70%{{opacity:1}}85%,100%{{opacity:.15}}}}
 .dot{{animation:blink 2s steps(1) infinite}}
+.ln{{opacity:0;animation:ln .5s ease-out forwards}}
+@keyframes ln{{from{{opacity:0;transform:translateX(-6px)}}to{{opacity:1;transform:none}}}}
 .glow{{animation:glow 6s ease-in-out infinite alternate}}
 @keyframes glow{{from{{opacity:.35}}to{{opacity:.7}}}}
 {''.join(css)}
@@ -120,16 +127,9 @@ def header():
 
 <rect x="596" y="40" width="380" height="250" rx="14" fill="#0f1018" fill-opacity=".85" stroke="{LINE}"/>
 <circle cx="616" cy="60" r="5" fill="#ff5f57"/><circle cx="632" cy="60" r="5" fill="#febc2e"/><circle cx="648" cy="60" r="5" fill="#28c840"/>
-<text x="786" y="64" text-anchor="middle" font-family="{MONO}" font-size="11" fill="{MUTED}">fullstack.ts</text>
-<path d="{path}" fill="none" stroke="{LINE}" stroke-width="2" stroke-dasharray="4 4"/>
-{''.join(node_svg)}
-<circle r="5" fill="{C2}">
-  <animateMotion dur="3.6s" repeatCount="indefinite" path="{packet}" keyPoints="0;1;1" keyTimes="0;.6;1" calcMode="linear"/>
-</circle>
-<circle r="11" fill="{C2}" fill-opacity=".18">
-  <animateMotion dur="3.6s" repeatCount="indefinite" path="{packet}" keyPoints="0;1;1" keyTimes="0;.6;1" calcMode="linear"/>
-</circle>
-<text x="786" y="278" text-anchor="middle" font-family="{MONO}" font-size="10" fill="{MUTED}">✓ 200 OK · em produção</text>
+<text x="786" y="64" text-anchor="middle" font-family="{MONO}" font-size="11" fill="{MUTED}">agnes.ts</text>
+<line x1="596" y1="76" x2="976" y2="76" stroke="{LINE}"/>
+{''.join(code_svg)}
 </svg>"""
     (OUT / "header.svg").write_text(svg, encoding="utf-8")
 
