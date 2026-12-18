@@ -5,8 +5,7 @@
 <br/>
 
 <a href="https://www.linkedin.com/in/euagnes/"><img src="https://img.shields.io/badge/LINKEDIN-14151f?style=for-the-badge&logo=linkedin&logoColor=ff5fa2" alt="LinkedIn" /></a>
-<a href="https://euagnes.github.io"><img src="https://img.shields.io/badge/PORTFÓLIO-ff5fa2?style=for-the-badge&logo=githubpages&logoColor=0d0e14" alt="Portfólio" /></a>
-<a href="mailto:agnessamira.dev@gmail.com"><img src="https://img.shields.io/badge/E--MAIL-14151f?style=for-the-badge&logo=gmail&logoColor=4fd1c5" alt="E-mail" /></a>
+<a href="mailto:agnessamira.dev@gmail.com"><img src="https://img.shields.io/badge/E--MAIL-ff5fa2?style=for-the-badge&logo=gmail&logoColor=0d0e14" alt="E-mail" /></a>
 
 </div>
 
@@ -66,7 +65,6 @@
 <p><em>Aberta a oportunidades e boas conversas sobre desenvolvimento.</em></p>
 
 <a href="https://www.linkedin.com/in/euagnes/">LinkedIn</a> ·
-<a href="https://euagnes.github.io">Portfólio</a> ·
 <a href="mailto:agnessamira.dev@gmail.com">E-mail</a>
 
 </div>
