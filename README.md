@@ -18,17 +18,20 @@
 
 ## <img src="title-projects.svg" width="880" alt="02 / Projetos" />
 
-◆ **Portal financeiro interno** · <kbd>TypeScript</kbd> <kbd>Node.js</kbd> <kbd>PostgreSQL</kbd> <kbd>Prisma</kbd><br>
+◆ **Portal financeiro** · <kbd>TypeScript</kbd> <kbd>Node.js</kbd> <kbd>PostgreSQL</kbd> <kbd>Prisma</kbd><br>
 Substituiu planilhas e automações soltas: integra CRM, planilhas e sistema de cobrança via APIs REST, concilia pagamentos por CNPJ e tem login Google restrito ao domínio e trilha de auditoria.
 
-◆ **BIs e relatórios personalizados** · <kbd>React</kbd> <kbd>BigQuery</kbd> <kbd>APIs REST</kbd><br>
-Indicadores de produtividade, financeiro, equipamentos e chamados, com exportação para PDF e Excel. Inclui um BI padrão com 8 áreas de indicadores e modo TV.
+◆ **Dashboards de BI** · <kbd>React</kbd> <kbd>BigQuery</kbd> <kbd>APIs REST</kbd><br>
+Indicadores de produtividade, financeiro, equipamentos e chamados, com exportação para PDF e Excel e modo TV para telões.
 
-◆ **Relatório automático por e-mail** · <kbd>Node.js</kbd> <kbd>jobs agendados</kbd><br>
+◆ **Relatórios automáticos por e-mail** · <kbd>Node.js</kbd> <kbd>jobs agendados</kbd><br>
 Envio agendado, destinatários por cliente e proteção contra envio duplicado, substituindo um fluxo manual.
 
 ◆ **Geradores de documentos** · <kbd>PDF</kbd> <kbd>QR Code</kbd><br>
 Ordens de serviço em PDF e etiquetas de equipamento com QR Code integradas a uma API REST.
+
+◆ **IA no desenvolvimento** · <kbd>Claude</kbd> <kbd>Claude Code</kbd> <kbd>agentes</kbd><br>
+Uso Claude Code, agentes e skills no dia a dia para desenvolver mais rápido e automatizar tarefas repetitivas.
 
 ◆ **Sites e landing pages** · <kbd>React</kbd> <kbd>Tailwind</kbd> <kbd>WordPress</kbd> <kbd>Figma</kbd><br>
 Landing pages e temas WordPress sob medida a partir do Figma, com SEO local e formulários integrados ao WhatsApp.
@@ -45,7 +48,6 @@ Landing pages e temas WordPress sob medida a partir do Figma, com SEO local e fo
   <img src="https://img.shields.io/badge/Supabase-14151f?style=for-the-badge&logo=supabase&logoColor=4fd1c5" alt="Supabase" />
   <img src="https://img.shields.io/badge/Claude-14151f?style=for-the-badge&logo=claude&logoColor=ffb86b" alt="Claude" />
   <img src="https://img.shields.io/badge/BigQuery-14151f?style=for-the-badge&logo=googlebigquery&logoColor=60a5fa" alt="BigQuery" />
-  <img src="https://img.shields.io/badge/Playwright-14151f?style=for-the-badge&logo=playwright&logoColor=4fd1c5" alt="Playwright" />
   <img src="https://img.shields.io/badge/Git-14151f?style=for-the-badge&logo=git&logoColor=ff5fa2" alt="Git" />
   <img src="https://img.shields.io/badge/Railway-14151f?style=for-the-badge&logo=railway&logoColor=e8e6f0" alt="Railway" />
   <img src="https://img.shields.io/badge/Cloudflare-14151f?style=for-the-badge&logo=cloudflare&logoColor=ffb86b" alt="Cloudflare" />
