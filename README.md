@@ -18,9 +18,6 @@
 
 ## <img src="title-projects.svg" width="880" alt="02 / Projetos" />
 
-◆ **Portal financeiro** · <kbd>TypeScript</kbd> <kbd>Node.js</kbd> <kbd>PostgreSQL</kbd> <kbd>Prisma</kbd><br>
-Substituiu planilhas e automações soltas: integra CRM, planilhas e sistema de cobrança via APIs REST, concilia pagamentos por CNPJ e tem login Google restrito ao domínio e trilha de auditoria.
-
 ◆ **Dashboards de BI** · <kbd>React</kbd> <kbd>BigQuery</kbd> <kbd>APIs REST</kbd><br>
 Indicadores de produtividade, financeiro, equipamentos e chamados, com exportação para PDF e Excel e modo TV para telões.
 
