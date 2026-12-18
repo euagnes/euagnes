@@ -18,20 +18,12 @@
 
 ## <img src="profile/title-projects.svg" width="880" alt="02 / Projetos" />
 
-◆ **Dashboards de BI** · <kbd>React</kbd> <kbd>BigQuery</kbd> <kbd>APIs REST</kbd><br>
-Indicadores de produtividade, financeiro, equipamentos e chamados, com exportação para PDF e Excel e modo TV para telões.
-
-◆ **Relatórios automáticos por e-mail** · <kbd>Node.js</kbd> <kbd>jobs agendados</kbd><br>
-Envio agendado, destinatários por cliente e proteção contra envio duplicado, substituindo um fluxo manual.
-
-◆ **Geradores de documentos** · <kbd>PDF</kbd> <kbd>QR Code</kbd><br>
-Ordens de serviço em PDF e etiquetas de equipamento com QR Code integradas a uma API REST.
-
-◆ **IA no desenvolvimento** · <kbd>Claude</kbd> <kbd>Claude Code</kbd> <kbd>agentes</kbd><br>
-Uso Claude Code, agentes e skills no dia a dia para desenvolver mais rápido e automatizar tarefas repetitivas.
-
-◆ **Sites e landing pages** · <kbd>React</kbd> <kbd>Tailwind</kbd> <kbd>WordPress</kbd> <kbd>Figma</kbd><br>
-Landing pages e temas WordPress sob medida a partir do Figma, com SEO local e formulários integrados ao WhatsApp.
+<p align="center">
+  <img src="profile/project-bi.svg" width="49%" alt="Dashboards de BI: indicadores com exportação para PDF e Excel e modo TV" />
+  <img src="profile/project-relatorios.svg" width="49%" alt="Relatórios automáticos por e-mail com envio agendado" />
+  <img src="profile/project-ia.svg" width="49%" alt="IA no desenvolvimento: Claude Code, agentes e skills" />
+  <img src="profile/project-sites.svg" width="49%" alt="Sites e landing pages em React, Tailwind e WordPress" />
+</p>
 
 ## <img src="profile/title-stack.svg" width="880" alt="03 / Tecnologias" />
 

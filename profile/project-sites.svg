@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 232" width="440" height="232" role="img" aria-label="Sites e landing pages">
+<style>
+.pulse{animation:p 2s ease-in-out infinite}@keyframes p{50%{opacity:.35}}
+.sweep{animation:s 5s ease-in-out infinite}@keyframes s{0%{transform:translateX(-120px);opacity:0}20%{opacity:1}60%{opacity:1}100%{transform:translateX(320px);opacity:0}}
+.glow{animation:g 4s ease-in-out infinite alternate}@keyframes g{from{opacity:.55}to{opacity:1}}
+</style>
+<defs>
+  <radialGradient id="t" cx="0" cy="0" r="1"><stop offset="0" stop-color="#ff5fa2" stop-opacity=".16"/><stop offset="1" stop-color="#ff5fa2" stop-opacity="0"/></radialGradient>
+  <linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#ff5fa2" stop-opacity="0"/><stop offset=".5" stop-color="#ff5fa2"/><stop offset="1" stop-color="#ff5fa2" stop-opacity="0"/></linearGradient>
+  <clipPath id="c"><rect width="440" height="232" rx="14"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+  <rect width="440" height="232" fill="#0d0e14"/>
+  <rect class="glow" width="440" height="232" fill="url(#t)"/>
+  <rect x="130.0" y="0" width="180" height="2" fill="url(#l)"/>
+  <rect class="sweep" x="160.0" y="0" width="80" height="2" fill="#fff" fill-opacity=".55"/>
+</g>
+<rect x=".5" y=".5" width="439" height="231" rx="14" fill="none" stroke="#262838"/>
+<text x="24" y="38" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="10.5" font-weight="700" letter-spacing="2" fill="#ff5fa2">WEB · FRONT-END</text>
+<rect x="326" y="22" width="90" height="24" rx="12" fill="#ff5fa2" fill-opacity=".1" stroke="#ff5fa2" stroke-opacity=".5"/>
+<circle class="pulse" cx="340" cy="34" r="3.5" fill="#ff5fa2"/>
+<text x="350" y="38" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="10" font-weight="700" letter-spacing="1" fill="#ff5fa2">ENTREGUE</text>
+<text x="24" y="76" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="23" font-weight="800" fill="#e8e6f0">Sites e landing pages</text>
+<text x="24" y="108" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#c9c7d6">Landing pages e temas WordPress sob medida a</text><text x="24" y="129" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#c9c7d6">partir do Figma, com SEO local e formulários</text><text x="24" y="150" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#c9c7d6">integrados ao WhatsApp.</text>
+<rect x="24" y="186" width="55" height="24" rx="12" fill="#ff5fa2" fill-opacity=".1" stroke="#ff5fa2" stroke-opacity=".45"/><text x="52" y="202" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="10.5" font-weight="700" fill="#ff5fa2">React</text><rect x="87.0" y="186" width="75" height="24" rx="12" fill="#ff5fa2" fill-opacity=".1" stroke="#ff5fa2" stroke-opacity=".45"/><text x="124" y="202" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="10.5" font-weight="700" fill="#ff5fa2">Tailwind</text><rect x="169.8" y="186" width="81" height="24" rx="12" fill="#ff5fa2" fill-opacity=".1" stroke="#ff5fa2" stroke-opacity=".45"/><text x="210" y="202" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="10.5" font-weight="700" fill="#ff5fa2">WordPress</text><rect x="259.20000000000005" y="186" width="55" height="24" rx="12" fill="#ff5fa2" fill-opacity=".1" stroke="#ff5fa2" stroke-opacity=".45"/><text x="287" y="202" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace" font-size="10.5" font-weight="700" fill="#ff5fa2">Figma</text>
+</svg>

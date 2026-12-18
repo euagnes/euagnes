@@ -187,3 +187,67 @@ title("04", "git log --stats", "Atividade", "stats")
 title("05", "ping", "Contato", "contact")
 about()
 print("ok:", sorted(p.name for p in OUT.iterdir()))
+
+
+# ---------------------------------------------------------------- cards de projeto
+import textwrap
+
+PROJECTS = [
+    ("project-bi", "DADOS · BI", "Dashboards de BI", "EM PRODUÇÃO", C3,
+     "Indicadores de produtividade, financeiro, equipamentos e chamados, com exportação para PDF e Excel e modo TV para telões.",
+     ["React", "BigQuery", "APIs REST"]),
+    ("project-relatorios", "BACK-END · AUTOMAÇÃO", "Relatórios automáticos", "EM PRODUÇÃO", C2,
+     "Envio agendado por e-mail, destinatários por cliente e proteção contra envio duplicado, substituindo um fluxo manual.",
+     ["Node.js", "TypeScript", "jobs agendados"]),
+    ("project-ia", "IA · PRODUTIVIDADE", "IA no desenvolvimento", "NO DIA A DIA", "#a78bfa",
+     "Uso Claude Code, agentes e skills no dia a dia para desenvolver mais rápido e automatizar tarefas repetitivas.",
+     ["Claude", "Claude Code", "agentes"]),
+    ("project-sites", "WEB · FRONT-END", "Sites e landing pages", "ENTREGUE", C1,
+     "Landing pages e temas WordPress sob medida a partir do Figma, com SEO local e formulários integrados ao WhatsApp.",
+     ["React", "Tailwind", "WordPress", "Figma"]),
+]
+
+
+def project_card(slug, kicker, title_txt, status, col, desc, tags):
+    W, H = 440, 232
+    lines = textwrap.wrap(desc, 50)
+    desc_svg = "".join(f'<text x="24" y="{108 + i*21}" font-family="{SANS}" font-size="14" fill="#c9c7d6">{escape(l)}</text>'
+                       for i, l in enumerate(lines))
+    chips, x = [], 24
+    for t in tags:
+        w = len(t) * 6.6 + 22
+        chips.append(f'<rect x="{x}" y="{H-46}" width="{w:.0f}" height="24" rx="12" fill="{col}" fill-opacity=".1" stroke="{col}" stroke-opacity=".45"/>'
+                     f'<text x="{x + w/2:.0f}" y="{H-30}" text-anchor="middle" font-family="{MONO}" font-size="10.5" font-weight="700" fill="{col}">{escape(t)}</text>')
+        x += w + 8
+    pw = len(status) * 7 + 34
+    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="{escape(title_txt)}">
+<style>
+.pulse{{animation:p 2s ease-in-out infinite}}@keyframes p{{50%{{opacity:.35}}}}
+.sweep{{animation:s 5s ease-in-out infinite}}@keyframes s{{0%{{transform:translateX(-120px);opacity:0}}20%{{opacity:1}}60%{{opacity:1}}100%{{transform:translateX(320px);opacity:0}}}}
+.glow{{animation:g 4s ease-in-out infinite alternate}}@keyframes g{{from{{opacity:.55}}to{{opacity:1}}}}
+</style>
+<defs>
+  <radialGradient id="t" cx="0" cy="0" r="1"><stop offset="0" stop-color="{col}" stop-opacity=".16"/><stop offset="1" stop-color="{col}" stop-opacity="0"/></radialGradient>
+  <linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="{col}" stop-opacity="0"/><stop offset=".5" stop-color="{col}"/><stop offset="1" stop-color="{col}" stop-opacity="0"/></linearGradient>
+  <clipPath id="c"><rect width="{W}" height="{H}" rx="14"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+  <rect width="{W}" height="{H}" fill="{BG}"/>
+  <rect class="glow" width="{W}" height="{H}" fill="url(#t)"/>
+  <rect x="{W/2-90}" y="0" width="180" height="2" fill="url(#l)"/>
+  <rect class="sweep" x="{W/2-60}" y="0" width="80" height="2" fill="#fff" fill-opacity=".55"/>
+</g>
+<rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="14" fill="none" stroke="{LINE}"/>
+<text x="24" y="38" font-family="{MONO}" font-size="10.5" font-weight="700" letter-spacing="2" fill="{col}">{escape(kicker)}</text>
+<rect x="{W-24-pw}" y="22" width="{pw}" height="24" rx="12" fill="{col}" fill-opacity=".1" stroke="{col}" stroke-opacity=".5"/>
+<circle class="pulse" cx="{W-24-pw+14}" cy="34" r="3.5" fill="{col}"/>
+<text x="{W-24-pw+24}" y="38" font-family="{MONO}" font-size="10" font-weight="700" letter-spacing="1" fill="{col}">{escape(status)}</text>
+<text x="24" y="76" font-family="{SANS}" font-size="23" font-weight="800" fill="{TXT}">{escape(title_txt)}</text>
+{desc_svg}
+{''.join(chips)}
+</svg>"""
+    (OUT / f"{slug}.svg").write_text(svg, encoding="utf-8")
+
+
+for p in PROJECTS:
+    project_card(*p)
