@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="header.svg" width="100%" alt="Agnes Samira — Desenvolvedora Full Stack (TypeScript, Node.js, React, PostgreSQL)" />
+<img src="profile/header.svg" width="100%" alt="Agnes Samira — Desenvolvedora Full Stack (TypeScript, Node.js, React, PostgreSQL)" />
 
 <br/>
 
@@ -10,13 +10,13 @@
 
 </div>
 
-## <img src="title-about.svg" width="880" alt="01 / Sobre" />
+## <img src="profile/title-about.svg" width="880" alt="01 / Sobre" />
 
 <p align="center">
-  <img src="about-card.svg" width="880" alt="Desenvolvedora full stack com mais de 3 anos criando aplicações web, serviços back-end e integrações entre sistemas. Uso IA no dia a dia para desenvolver e automatizar." />
+  <img src="profile/about-card.svg" width="880" alt="Desenvolvedora full stack com mais de 3 anos criando aplicações web, serviços back-end e integrações entre sistemas. Uso IA no dia a dia para desenvolver e automatizar." />
 </p>
 
-## <img src="title-projects.svg" width="880" alt="02 / Projetos" />
+## <img src="profile/title-projects.svg" width="880" alt="02 / Projetos" />
 
 ◆ **Dashboards de BI** · <kbd>React</kbd> <kbd>BigQuery</kbd> <kbd>APIs REST</kbd><br>
 Indicadores de produtividade, financeiro, equipamentos e chamados, com exportação para PDF e Excel e modo TV para telões.
@@ -33,7 +33,7 @@ Uso Claude Code, agentes e skills no dia a dia para desenvolver mais rápido e a
 ◆ **Sites e landing pages** · <kbd>React</kbd> <kbd>Tailwind</kbd> <kbd>WordPress</kbd> <kbd>Figma</kbd><br>
 Landing pages e temas WordPress sob medida a partir do Figma, com SEO local e formulários integrados ao WhatsApp.
 
-## <img src="title-stack.svg" width="880" alt="03 / Tecnologias" />
+## <img src="profile/title-stack.svg" width="880" alt="03 / Tecnologias" />
 
 <p align="center">
   <img src="https://img.shields.io/badge/TypeScript-14151f?style=for-the-badge&logo=typescript&logoColor=60a5fa" alt="TypeScript" />
@@ -52,22 +52,22 @@ Landing pages e temas WordPress sob medida a partir do Figma, com SEO local e fo
   <img src="https://img.shields.io/badge/Figma-14151f?style=for-the-badge&logo=figma&logoColor=a78bfa" alt="Figma" />
 </p>
 
-## <img src="title-stats.svg" width="880" alt="04 / Atividade" />
+## <img src="profile/title-stats.svg" width="880" alt="04 / Atividade" />
 
 <p align="center">
-  <img src="stats.svg" width="880" alt="Estatísticas do GitHub, incluindo repositórios privados" />
+  <img src="profile/stats.svg" width="880" alt="Estatísticas do GitHub, incluindo repositórios privados" />
 </p>
 <p align="center">
-  <img src="langs.svg" width="880" alt="Linguagens mais usadas" />
+  <img src="profile/langs.svg" width="880" alt="Linguagens mais usadas" />
 </p>
 <p align="center">
-  <img src="heatmap.svg" width="880" alt="Contribuições no último ano" />
+  <img src="profile/heatmap.svg" width="880" alt="Contribuições no último ano" />
 </p>
 <p align="center">
-  <img src="heatmap-3d.svg" width="880" alt="Contribuições no último ano em 3D" />
+  <img src="profile/heatmap-3d.svg" width="880" alt="Contribuições no último ano em 3D" />
 </p>
 
-## <img src="title-contact.svg" width="880" alt="05 / Contato" />
+## <img src="profile/title-contact.svg" width="880" alt="05 / Contato" />
 
 <div align="center">
 

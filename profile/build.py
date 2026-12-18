@@ -3,32 +3,34 @@ from pathlib import Path
 from html import escape
 
 CONFIG = {
-    "user": "euagnes",            # <- seu usuário do GitHub
+    "user": "euagnes",
     "first": "Agnes",
     "last": "Samira",
-    "subtitle": "DEV LOW-CODE · AUVO TECNOLOGIA · SISTEMAS DE INFORMAÇÃO",
-    "tags": "AUTOMAÇÃO · INTEGRAÇÕES · APIs · DADOS",
+    "status": "online · Juiz de Fora, MG",
+    "subtitle": "DESENVOLVEDORA FULL STACK · TYPESCRIPT · NODE.JS",
+    "tags": "BACK-END · FRONT-END · INTEGRAÇÕES · IA",
     "typing": [
-        "conectando APIs com n8n e Make",
-        "automatizando o financeiro da Auvo",
-        "construindo ferramentas internas no LowHub",
-        "transformando planilha em sistema",
+        "construindo APIs REST com Node.js e TypeScript",
+        "integrando sistemas com webhooks e APIs",
+        "criando dashboards com React e BigQuery",
+        "criando agentes de IA com Claude",
     ],
     "about": [
-        "Dev no time de Low-Code da Auvo Tecnologia. Trabalho com",
-        "automações, integrações e ferramentas internas: faço sistemas",
-        "que não foram feitos para conversar entre si conversarem.",
+        "Desenvolvedora full stack com mais de 3 anos criando aplicações",
+        "web, serviços back-end e integrações entre sistemas.",
+        "Uso IA no dia a dia para desenvolver e automatizar.",
     ],
     "rows": [
-        ("AGORA", "Automações e integrações no time de Low-Code da Auvo"),
+        ("BACK-END", "Node.js · TypeScript · APIs REST · webhooks · jobs agendados"),
+        ("FRONT-END", "React · Tailwind CSS · HTML/CSS · Figma"),
+        ("DADOS", "PostgreSQL · Prisma · BigQuery · Supabase"),
+        ("IA", "Claude · Claude Code · agentes de IA · skills"),
+        ("DEPLOY", "Railway · Cloudflare · DNS · SSL · Git"),
         ("ESTUDO", "Sistemas de Informação · Estácio"),
-        ("FORMAÇÃO", "Logística, o que explica o gosto por processo"),
-        ("NO DIA A DIA", "n8n · Make · Supabase · LowHub (Prisma + PostgreSQL)"),
-        ("INTEGRO", "Auvo API · QI Tech · Superlógica · CloudChat · BigQuery"),
     ],
 }
 
-OUT = Path(__file__).parent / "profile"
+OUT = Path(__file__).resolve().parent
 OUT.mkdir(exist_ok=True)
 
 BG, PANEL, LINE = "#0d0e14", "#14151f", "#262838"
@@ -63,8 +65,8 @@ def header():
   <g id="k{i}"><rect class="blink" x="78" y="203" width="9" height="19" fill="{C1}"/></g>""")
 
     # mini workflow à direita
-    nodes = [("Webhook", "trigger", 616, 88, C3), ("Auvo API", "GET /tasks", 816, 88, C2),
-             ("AI Agent", "claude · resume", 616, 198, "#a78bfa"), ("Supabase", "insert", 816, 198, C1)]
+    nodes = [("React", "dashboard.tsx", 616, 88, C3), ("Node API", "GET /api/dados", 816, 88, C2),
+             ("AI Agent", "claude · LLM", 616, 198, "#a78bfa"), ("PostgreSQL", "prisma.upsert", 816, 198, C1)]
     nw, nh = 140, 58
     node_svg = []
     for k, (name, sub, x, y, col) in enumerate(nodes):
@@ -107,7 +109,7 @@ def header():
 <rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="18" fill="none" stroke="{LINE}"/>
 
 <circle class="dot" cx="50" cy="52" r="4" fill="{C3}"/>
-<text x="62" y="56" font-family="{MONO}" font-size="12" fill="{MUTED}">~/{CONFIG['user']} · online · executando workflows</text>
+<text x="62" y="56" font-family="{MONO}" font-size="12" fill="{MUTED}">~/{CONFIG['user']} · {CONFIG['status']}</text>
 
 <text x="48" y="132" font-family="{SANS}" font-size="64" font-weight="800" letter-spacing="-1.5" fill="{TXT}">{CONFIG['first']} <tspan fill="url(#name)">{CONFIG['last']}</tspan></text>
 <rect x="50" y="150" width="90" height="4" rx="2" fill="{C1}"/><rect x="146" y="150" width="34" height="4" rx="2" fill="{C2}"/>
@@ -118,7 +120,7 @@ def header():
 
 <rect x="596" y="40" width="380" height="250" rx="14" fill="#0f1018" fill-opacity=".85" stroke="{LINE}"/>
 <circle cx="616" cy="60" r="5" fill="#ff5f57"/><circle cx="632" cy="60" r="5" fill="#febc2e"/><circle cx="648" cy="60" r="5" fill="#28c840"/>
-<text x="786" y="64" text-anchor="middle" font-family="{MONO}" font-size="11" fill="{MUTED}">integracao.workflow</text>
+<text x="786" y="64" text-anchor="middle" font-family="{MONO}" font-size="11" fill="{MUTED}">fullstack.ts</text>
 <path d="{path}" fill="none" stroke="{LINE}" stroke-width="2" stroke-dasharray="4 4"/>
 {''.join(node_svg)}
 <circle r="5" fill="{C2}">
@@ -127,7 +129,7 @@ def header():
 <circle r="11" fill="{C2}" fill-opacity=".18">
   <animateMotion dur="3.6s" repeatCount="indefinite" path="{packet}" keyPoints="0;1;1" keyTimes="0;.6;1" calcMode="linear"/>
 </circle>
-<text x="786" y="278" text-anchor="middle" font-family="{MONO}" font-size="10" fill="{MUTED}">✓ execução concluída · 200 OK</text>
+<text x="786" y="278" text-anchor="middle" font-family="{MONO}" font-size="10" fill="{MUTED}">✓ 200 OK · em produção</text>
 </svg>"""
     (OUT / "header.svg").write_text(svg, encoding="utf-8")
 
@@ -179,8 +181,9 @@ def about():
 
 header()
 title("01", "whoami", "Sobre", "about")
-title("02", "ls integracoes/", "Integrações", "integrations")
+title("02", "ls projetos/", "Projetos", "projects")
 title("03", "cat stack.txt", "Tecnologias", "stack")
-title("04", "ping", "Contato", "contact")
+title("04", "git log --stats", "Atividade", "stats")
+title("05", "ping", "Contato", "contact")
 about()
 print("ok:", sorted(p.name for p in OUT.iterdir()))

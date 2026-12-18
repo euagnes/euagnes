@@ -4,14 +4,14 @@ Gera stats.svg, langs.svg, heatmap.svg e heatmap-3d.svg com dados reais do GitHu
 Roda no GitHub Actions (.github/workflows/stats.yml). Variáveis:
   GH_TOKEN  token pessoal (escopos: repo, read:user) -> conta repositórios privados
   GH_USER   seu usuário
-Teste local sem token:  python gen_stats.py --demo
+Teste local sem token:  python profile/gen_stats.py --demo
 """
 import json, os, sys, random, math, urllib.request
 from datetime import date, datetime, timedelta, timezone
 from html import escape
 from pathlib import Path
 
-OUT = Path(__file__).resolve().parent   # raiz do repositório
+OUT = Path(__file__).resolve().parent   # pasta profile/ (onde ficam os SVGs)
 EXCLUDE_LANGS = {"HTML", "CSS", "Jupyter Notebook"}   # linguagens a ignorar no gráfico
 TOP_LANGS = 6
 
